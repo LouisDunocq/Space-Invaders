@@ -65,7 +65,7 @@ Pour compiler et exécuter le projet depuis les sources, les outils suivants son
 Cloner le dépôt Git :
 
 ```bash
-git clone https://github.com/LouisDunocq/Space-Invadres
+git clone https://github.com/LouisDunocq/Space-Invaders
 ```
 
 Se déplacer dans le dossier du projet :
